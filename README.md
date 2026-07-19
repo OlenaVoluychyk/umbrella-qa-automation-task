@@ -35,16 +35,16 @@ Playwright-based test automation suite covering both API tests (via a service la
    cp .env.example .env
    ```
 
-| Variable       | Description                                                                              |
-| -------------- | ------------------------------------------------------------------------------------------ |
-| `BASE_URL`     | App URL used for `page.goto()` in UI tests                                                 |
-| `BASE_API_URL` | Base URL prefixed onto every service's path in `BaseHttpService`                           |
-| `USERNAME`     | Login username used by `LoginHelper` / `LoginService`                                      |
-| `PASSWORD`     | Login password used by `LoginHelper` / `LoginService`                                      |
-| `HEADLESS`     | Set to `1` to run browsers headless; leave unset/`0` to run headed                         |
+| Variable       | Description                                                                                 |
+| -------------- | ------------------------------------------------------------------------------------------- |
+| `BASE_URL`     | App URL used for `page.goto()` in UI tests                                                  |
+| `BASE_API_URL` | Base URL prefixed onto every service's path in `BaseHttpService`                            |
+| `USERNAME`     | Login username used by `LoginHelper` / `LoginService`                                       |
+| `PASSWORD`     | Login password used by `LoginHelper` / `LoginService`                                       |
+| `HEADLESS`     | Set to `1` to run browsers headless; leave unset/`0` to run headed                          |
 | `CI`           | Set to `1` to enable retries (2 retries when set, 0 otherwise — see `playwright.config.ts`) |
 
-   `TOKEN` is **not** set manually — it's written to `process.env.TOKEN` at runtime by `LoginHelper.setToken()` after login, then read by `BaseHttpService` for the `Authorization` header.
+`TOKEN` is **not** set manually — it's written to `process.env.TOKEN` at runtime by `LoginHelper.setToken()` after login, then read by `BaseHttpService` for the `Authorization` header.
 
 ## Running tests
 
